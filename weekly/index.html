@@ -51,38 +51,36 @@
     .tag-unclear { background: #fff3cd; color: #664d03; }
     .bottom-line { background: #fff; border-left: 4px solid #dc3545; }
     .week-card.latest { border-left: 4px solid #dc3545 !important; }
+    .affiliate-notice { background-color: #f8f9fa; border-bottom: 1px solid #e9ecef; font-size: 0.7rem; color: #6c757d; }
+    .site-notice { background-color: #fff8e1; border: 1px solid #ffe08a; color: #5d4700; border-radius: 8px; }
+    .crumb a { color: #dc3545; text-decoration: none; }
+    .kw-table td:first-child { font-weight: 700; white-space: nowrap; }
+    .why-card { border-radius: 12px; }
   </style>
 </head>
 <body class="bg-light text-dark d-flex flex-column min-vh-100">
 
+
   <header class="bg-dark text-white py-2 px-3 d-flex justify-content-between align-items-center">
     <a href="/" class="fw-bold fs-6 text-white text-decoration-none">JapanMania</a>
     <div class="d-flex align-items-center gap-2">
-      <a href="/buyee-flow" class="text-white text-decoration-none small fw-bold border border-secondary rounded px-2 py-1" data-i18n="f_guide">Buying Guide</a>
-      <small class="text-secondary d-none d-md-inline" data-i18n="tagline">Weekly Report &amp; Buying from Japan</small>
-      <select id="langSelect" class="form-select form-select-sm w-auto bg-secondary text-white border-0" onchange="changeLanguage(this.value)" aria-label="Language">
-        <option value="en">English</option>
-        <option value="zh-TW">繁體中文</option>
-        <option value="zh-CN">简体中文</option>
-        <option value="es">Español</option>
-        <option value="fr">Français</option>
-        <option value="de">Deutsch</option>
-        <option value="ko">한국어</option>
-        <option value="th">ไทย</option>
-      </select>
+      <a href="/buyee-flow" class="text-white text-decoration-none small fw-bold border border-secondary rounded px-2 py-1">How to buy</a>
+      <small class="text-secondary d-none d-md-inline">Weekly Report &amp; Buying from Japan</small>
     </div>
   </header>
   <nav class="sub-nav bg-white border-bottom">
     <div class="container max-width-800 py-1 small fw-bold">
       <div class="nav-row d-flex gap-3 py-1">
-        <a href="/" data-i18n="nav_home">Home</a>
-        <a href="/weekly/" class="active" data-i18n="nav_wk">Weekly Report</a>
-        <a href="/buyee-flow" data-i18n="f_guide">Buying Guide</a>
+        <a href="/">Home</a>
+        <a href="/weekly/" class="active">Weekly Report</a>
+        <a href="/buyee-flow">How to buy</a>
+        <a href="/guides/aura-seeker-booster-box">Guides</a>
       </div>
       <div class="nav-row d-flex gap-3 py-1">
-        <a href="/pokemon" data-i18n="nav_pk">Pokémon</a>
+        <a href="/pokemon">Pokémon</a>
         <a href="/one-piece">ONE PIECE</a>
-        <a href="/dragon-ball" data-i18n="nav_db">Dragon Ball</a>
+        <a href="/dragon-ball">Dragon Ball</a>
+        <a href="/yugioh">Yu-Gi-Oh!</a>
       </div>
     </div>
   </nav>
@@ -140,6 +138,7 @@
     <div class="container text-center max-width-800">
       <div class="d-flex flex-wrap justify-content-center gap-3 mb-3">
         <a href="/buyee-flow" class="text-secondary text-decoration-none" data-i18n="f_guide">Buying Guide</a>
+        <a href="/guides/aura-seeker-booster-box" class="text-secondary text-decoration-none">Guides</a>
         <a href="/about" class="text-secondary text-decoration-none" data-i18n="f_about">About Us</a>
         <a href="/privacy" class="text-secondary text-decoration-none" data-i18n="f_privacy">Privacy Policy</a>
         <a href="/contact" class="text-secondary text-decoration-none" data-i18n="f_contact">Contact</a>

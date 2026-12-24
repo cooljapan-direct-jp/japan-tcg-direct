@@ -388,6 +388,14 @@
   };
   apply(pick(), false);
 
+  /* Affiliate click labels: links carry data-jm-label (page type: top / cat / guide / howto / weekly) */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a[data-jm-label]') : null;
+    if (a && typeof gtag === 'function') {
+      gtag('event', 'affiliate_click', { link_label: a.dataset.jmLabel, link_position: a.dataset.jmPos || '', page_path: location.pathname });
+    }
+  });
+
   /* Cookie consent (EU visitors) */
   var banner = document.getElementById('cookieBanner');
   if (!banner) return;
