@@ -39,7 +39,37 @@ FILE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-[a-z0-9-]+\.html$")
 
 # ---------- サイト共通の外枠(トップページと同じヘッダー・フッター・GA・Cookie同意) ----------
 
-def page_head(title, desc, canonical, extra_head=""):
+HEADER_HTML = """
+  <header class="bg-dark text-white py-2 px-3 d-flex justify-content-between align-items-center">
+    <a href="/" class="fw-bold fs-6 text-white text-decoration-none">JapanMania</a>
+    <div class="d-flex align-items-center gap-2">
+      <a href="/buyee-flow" class="text-white text-decoration-none small fw-bold border border-secondary rounded px-2 py-1">How to buy</a>
+      <small class="text-secondary d-none d-md-inline">Weekly Report &amp; Buying from Japan</small>
+    </div>
+  </header>
+"""
+
+# (key, label, href). Two rows: site sections, then card games.
+NAV_ROWS = [
+    [("home", "Home", "/"), ("weekly", "Weekly Report", "/weekly/"),
+     ("howto", "How to buy", "/buyee-flow"), ("guide", "Guides", "/guides/aura-seeker-booster-box")],
+    [("pokemon", "Pok\u00e9mon", "/pokemon"), ("one-piece", "ONE PIECE", "/one-piece"),
+     ("dragon-ball", "Dragon Ball", "/dragon-ball"), ("yugioh", "Yu-Gi-Oh!", "/yugioh")],
+]
+
+
+def nav_html(active):
+    rows = []
+    for row in NAV_ROWS:
+        links = "\n".join(
+            f'        <a href="{href}"' + (' class="active"' if key == active else "") + f'>{html.escape(label)}</a>'
+            for key, label, href in row)
+        rows.append(f'      <div class="nav-row d-flex gap-3 py-1">\n{links}\n      </div>')
+    return ('  <nav class="sub-nav bg-white border-bottom">\n    <div class="container max-width-800 py-1 small fw-bold">\n'
+            + "\n".join(rows) + '\n    </div>\n  </nav>\n')
+
+
+def page_head(title, desc, canonical, extra_head="", active="weekly"):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -93,42 +123,16 @@ def page_head(title, desc, canonical, extra_head=""):
     .tag-unclear {{ background: #fff3cd; color: #664d03; }}
     .bottom-line {{ background: #fff; border-left: 4px solid #dc3545; }}
     .week-card.latest {{ border-left: 4px solid #dc3545 !important; }}
+    .affiliate-notice {{ background-color: #f8f9fa; border-bottom: 1px solid #e9ecef; font-size: 0.7rem; color: #6c757d; }}
+    .site-notice {{ background-color: #fff8e1; border: 1px solid #ffe08a; color: #5d4700; border-radius: 8px; }}
+    .crumb a {{ color: #dc3545; text-decoration: none; }}
+    .kw-table td:first-child {{ font-weight: 700; white-space: nowrap; }}
+    .why-card {{ border-radius: 12px; }}
   </style>
 {extra_head}</head>
 <body class="bg-light text-dark d-flex flex-column min-vh-100">
 
-  <header class="bg-dark text-white py-2 px-3 d-flex justify-content-between align-items-center">
-    <a href="/" class="fw-bold fs-6 text-white text-decoration-none">JapanMania</a>
-    <div class="d-flex align-items-center gap-2">
-      <a href="/buyee-flow" class="text-white text-decoration-none small fw-bold border border-secondary rounded px-2 py-1" data-i18n="f_guide">Buying Guide</a>
-      <small class="text-secondary d-none d-md-inline" data-i18n="tagline">Weekly Report &amp; Buying from Japan</small>
-      <select id="langSelect" class="form-select form-select-sm w-auto bg-secondary text-white border-0" onchange="changeLanguage(this.value)" aria-label="Language">
-        <option value="en">English</option>
-        <option value="zh-TW">繁體中文</option>
-        <option value="zh-CN">简体中文</option>
-        <option value="es">Español</option>
-        <option value="fr">Français</option>
-        <option value="de">Deutsch</option>
-        <option value="ko">한국어</option>
-        <option value="th">ไทย</option>
-      </select>
-    </div>
-  </header>
-  <nav class="sub-nav bg-white border-bottom">
-    <div class="container max-width-800 py-1 small fw-bold">
-      <div class="nav-row d-flex gap-3 py-1">
-        <a href="/" data-i18n="nav_home">Home</a>
-        <a href="/weekly/" class="active" data-i18n="nav_wk">Weekly Report</a>
-        <a href="/buyee-flow" data-i18n="f_guide">Buying Guide</a>
-      </div>
-      <div class="nav-row d-flex gap-3 py-1">
-        <a href="/pokemon" data-i18n="nav_pk">Pokémon</a>
-        <a href="/one-piece">ONE PIECE</a>
-        <a href="/dragon-ball" data-i18n="nav_db">Dragon Ball</a>
-      </div>
-    </div>
-  </nav>
-"""
+{HEADER_HTML}{nav_html(active)}"""
 
 
 PAGE_FOOT = """
@@ -136,6 +140,7 @@ PAGE_FOOT = """
     <div class="container text-center max-width-800">
       <div class="d-flex flex-wrap justify-content-center gap-3 mb-3">
         <a href="/buyee-flow" class="text-secondary text-decoration-none" data-i18n="f_guide">Buying Guide</a>
+        <a href="/guides/aura-seeker-booster-box" class="text-secondary text-decoration-none">Guides</a>
         <a href="/about" class="text-secondary text-decoration-none" data-i18n="f_about">About Us</a>
         <a href="/privacy" class="text-secondary text-decoration-none" data-i18n="f_privacy">Privacy Policy</a>
         <a href="/contact" class="text-secondary text-decoration-none" data-i18n="f_contact">Contact</a>
