@@ -70,70 +70,80 @@
   <header class="bg-dark text-white py-2 px-3 d-flex justify-content-between align-items-center">
     <a href="/" class="fw-bold fs-6 text-white text-decoration-none">JapanMania</a>
     <div class="d-flex align-items-center gap-2">
-      <a href="/buyee-flow" class="text-white text-decoration-none small fw-bold border border-secondary rounded px-2 py-1" data-i18n="f_guide">Buying Guide</a>
-      <small class="text-secondary d-none d-md-inline" data-i18n="tagline">Weekly Report & Proxy Guide</small>
-      <select id="langSelect" class="form-select form-select-sm w-auto bg-secondary text-white border-0" onchange="changeLanguage(this.value)" aria-label="Language">
-        <option value="en">English</option>
-        <option value="zh-TW">繁體中文</option>
-        <option value="zh-CN">简体中文</option>
-        <option value="es">Español</option>
-        <option value="fr">Français</option>
-        <option value="de">Deutsch</option>
-        <option value="ko">한국어</option>
-        <option value="th">ไทย</option>
-      </select>
+      <a href="/buyee-flow" class="text-white text-decoration-none small fw-bold border border-secondary rounded px-2 py-1">How to buy</a>
+      <small class="text-secondary d-none d-md-inline">Weekly Report &amp; Buying from Japan</small>
     </div>
   </header>
   <nav class="sub-nav bg-white border-bottom">
     <div class="container max-width-800 py-1 small fw-bold">
       <div class="nav-row d-flex gap-3 py-1">
-        <a href="/" class="active" data-i18n="nav_home">Home</a>
-        <a href="/weekly/" data-i18n="nav_wk">Weekly Report</a>
-        <a href="/buyee-flow" data-i18n="f_guide">Buying Guide</a>
+        <a href="/" class="active">Home</a>
+        <a href="/weekly/">Weekly Report</a>
+        <a href="/buyee-flow">How to buy</a>
+        <a href="/guides/aura-seeker-booster-box">Guides</a>
       </div>
       <div class="nav-row d-flex gap-3 py-1">
-        <a href="/pokemon" data-i18n="nav_pk">Pokémon</a>
+        <a href="/pokemon">Pokémon</a>
         <a href="/one-piece">ONE PIECE</a>
-        <a href="/dragon-ball" data-i18n="nav_db">Dragon Ball</a>
+        <a href="/dragon-ball">Dragon Ball</a>
+        <a href="/yugioh">Yu-Gi-Oh!</a>
       </div>
     </div>
   </nav>
 
-  <div class="affiliate-notice py-1 text-center px-2" data-i18n="aff">
+
+  <div class="affiliate-notice py-1 text-center px-2">
     *This site contains affiliate links. We may earn a commission if you make a purchase via Buyee, at no extra cost to you.
   </div>
 
-  <div class="site-notice py-2 px-3 text-center" data-i18n="notice">
+  <div class="site-notice py-2 px-3 text-center">
     Labels such as "Appraised" or "Authenticated" are set by the seller or by Buyee's system. This site does not guarantee authenticity or condition. Please check the listing on Buyee and make your own decision before you buy.
   </div>
 
-  <h1 class="visually-hidden" data-i18n="site_h1">Japan TCG Weekly Report &amp; Buying Guide</h1>
+  <h1 class="visually-hidden">Japan TCG Weekly Report &amp; Buying Guide</h1>
 
   <!-- Weekly report link -->
   <div class="container max-width-800 pt-3">
     <a href="/weekly/" class="d-block bg-white border rounded p-3 text-decoration-none text-dark" style="border-left:4px solid #dc3545 !important;">
-      <div class="fw-bold small text-danger mb-1" data-i18n="wk_h">This Week in Japan</div>
-      <div class="extra-small text-muted" data-i18n="wk_p">Our weekly roundup of Japanese card news: what is official, what is only reported, and what is still unclear.</div>
-      <div class="extra-small fw-bold mt-1" data-i18n="wk_link">Read the weekly report →</div>
+      <div class="fw-bold small text-danger mb-1">This Week in Japan</div>
+      <div class="extra-small text-muted">Our weekly roundup of Japanese card news: what is official, what is only reported, and what is still unclear.</div>
+      <div class="extra-small fw-bold mt-1">Read the weekly report →</div>
     </a>
   </div>
 
+
+  <!-- Start here: what do you want to do? -->
+  <section class="container max-width-800 pt-3">
+    <div class="fw-bold small mb-2">What do you want to do?</div>
+    <div class="row g-2">
+      <div class="col-12 col-md-4"><a href="/buyee-flow" class="d-block bg-white border rounded p-3 h-100 text-decoration-none text-dark">
+        <div class="fw-bold small text-danger mb-1">Buy from Japan for the first time</div>
+        <div class="extra-small text-muted">How a proxy service works, what you pay, and what to check first.</div></a></div>
+      <div class="col-12 col-md-4"><a href="/guides/aura-seeker-booster-box" class="d-block bg-white border rounded p-3 h-100 text-decoration-none text-dark">
+        <div class="fw-bold small text-danger mb-1">Buy a specific product</div>
+        <div class="extra-small text-muted">Product guides, starting with the Pokémon “Aura Seeker” booster box.</div></a></div>
+      <div class="col-12 col-md-4"><a href="/weekly/" class="d-block bg-white border rounded p-3 h-100 text-decoration-none text-dark">
+        <div class="fw-bold small text-danger mb-1">See what is new in Japan</div>
+        <div class="extra-small text-muted">Weekly report: what is official, what is only reported, what is unclear.</div></a></div>
+    </div>
+  </section>
+
   <!-- First-time visitors: link to the buying guide -->
   <div class="container max-width-800 pt-3">
-    <a href="/buyee-flow" class="d-block small fw-bold text-danger text-decoration-none" data-i18n="first_link">First time buying from Japan? See how it works →</a>
+    <a href="/buyee-flow" class="d-block small fw-bold text-danger text-decoration-none">First time buying from Japan? See how it works →</a>
   </div>
 
   <!-- This week's topics on Buyee (update together with the weekly report) -->
   <section class="container max-width-800 pt-3">
     <div class="bg-white border rounded p-3">
-      <div class="fw-bold small mb-2" data-i18n="buy_h">Japan's New Releases on Buyee</div>
+      <div class="fw-bold small mb-2">Japan's New Releases on Buyee</div>
       <div class="d-grid gap-2">
-        <a href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fcrosssearch%252Fquery%252F%2525E3%252583%2525AF%2525E3%252583%2525B3%2525E3%252583%252594%2525E3%252583%2525BC%2525E3%252582%2525B9%2525E3%252582%2525AB%2525E3%252583%2525BC%2525E3%252583%252589%252520ST-37%252520ST-38%253Flang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-light border text-start fw-bold small">ONE PIECE starter decks ST-37 / ST-38 (Dec 19) ↗</a>
-        <a href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fcrosssearch%252Fquery%252F%2525E9%252581%25258A%2525E6%252588%2525AF%2525E7%25258E%25258B%252520DARK%252520SIDE%252520OF%252520DIMENSIONS%252520MOVIE%252520BOX%253Flang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-light border text-start fw-bold small">Yu-Gi-Oh! Dark Side of Dimensions 10th Anniversary Movie Box (Dec 19) ↗</a>
-        <a href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fcrosssearch%252Fquery%252F%2525E3%252583%252595%2525E3%252583%2525A5%2525E3%252583%2525BC%2525E3%252582%2525B8%2525E3%252583%2525A7%2525E3%252583%2525B3%2525E3%252583%2525AF%2525E3%252583%2525BC%2525E3%252583%2525AB%2525E3%252583%252589%252520FB12%253Flang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-light border text-start fw-bold small">Dragon Ball Fusion World FB12 &quot;REACH THE GOD&quot; (Dec 12) ↗</a>
-        <a href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252F%253Flang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-danger fw-bold">Search all of Buyee ↗</a>
+        <a data-jm-label="top" data-jm-pos="top" href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fcrosssearch%252Fquery%252F%2525E3%252583%2525AF%2525E3%252583%2525B3%2525E3%252583%252594%2525E3%252583%2525BC%2525E3%252582%2525B9%2525E3%252582%2525AB%2525E3%252583%2525BC%2525E3%252583%252589%252520ST-37%252520ST-38%253Flang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-light border text-start fw-bold small">ONE PIECE starter decks ST-37 / ST-38 (Dec 19) ↗</a>
+        <a data-jm-label="top" data-jm-pos="top" href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fcrosssearch%252Fquery%252F%2525E9%252581%25258A%2525E6%252588%2525AF%2525E7%25258E%25258B%252520DARK%252520SIDE%252520OF%252520DIMENSIONS%252520MOVIE%252520BOX%253Flang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-light border text-start fw-bold small">Yu-Gi-Oh! Dark Side of Dimensions 10th Anniversary Movie Box (Dec 19) ↗</a>
+        <a data-jm-label="top" data-jm-pos="top" href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fcrosssearch%252Fquery%252F%2525E3%252583%252595%2525E3%252583%2525A5%2525E3%252583%2525BC%2525E3%252582%2525B8%2525E3%252583%2525A7%2525E3%252583%2525B3%2525E3%252583%2525AF%2525E3%252583%2525BC%2525E3%252583%2525AB%2525E3%252583%252589%252520FB12%253Flang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-light border text-start fw-bold small">Dragon Ball Fusion World FB12 &quot;REACH THE GOD&quot; (Dec 12) ↗</a>
+        <a data-jm-label="top" data-jm-pos="top" href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252F%253Flang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-danger fw-bold">Search all of Buyee ↗</a>
       </div>
-      <div class="extra-small text-muted mt-2" data-i18n="buy_note">Listings and prices change all the time. Check the photos and description on Buyee before you buy.</div>
+      <div class="extra-small text-muted mt-2">Listings and prices change all the time. Check the photos and description on Buyee before you buy.</div>
       <div class="extra-small text-muted mt-2">Paid links: buttons marked ↗ go to Buyee through our affiliate partner. JapanMania may earn a commission if you buy, at no extra cost to you.</div>
     </div>
   </section>
@@ -141,30 +151,38 @@
   <!-- Categories -->
   <section class="py-4 container max-width-800 border-top">
     <div class="text-center mb-3">
-      <h2 class="fw-bold fs-5" data-i18n="cat_h">Browse Japanese TCG Categories on Buyee</h2>
+      <h2 class="fw-bold fs-5">Browse Japanese TCG Categories on Buyee</h2>
     </div>
     <div class="row g-2">
       <div class="col-12 col-md-6">
         <div class="p-2 border rounded bg-white shadow-sm d-flex align-items-center justify-content-between">
-          <div class="fw-bold fs-6">Pokémon <span class="text-muted extra-small d-block fw-normal">(ポケモン)</span><a href="/pokemon" class="extra-small text-danger fw-bold text-decoration-none" data-i18n="cat_guide">Buying tips →</a></div>
+          <div class="fw-bold fs-6">Pokémon <span class="text-muted extra-small d-block fw-normal">(ポケモン)</span><a href="/pokemon" class="extra-small text-danger fw-bold text-decoration-none">Buying tips →</a></div>
           <div class="d-flex gap-1">
-            <a href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fsearch%252Fcategory%252F2084241343%253Fsort%253Dscore%2526ranking%253Dpopular%2526buynow%253D1%2526isAppraisal%253D1%2526page%253D1%2526lang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-sm btn-danger extra-small fw-bold text-center" style="min-width:6.5rem;">Buy It Now ↗</a>
+            <a data-jm-label="top" data-jm-pos="top" href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fsearch%252Fcategory%252F2084241343%253Fsort%253Dscore%2526ranking%253Dpopular%2526buynow%253D1%2526isAppraisal%253D1%2526page%253D1%2526lang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-sm btn-danger extra-small fw-bold text-center" style="min-width:6.5rem;">Buy It Now ↗</a>
           </div>
         </div>
       </div>
       <div class="col-12 col-md-6">
         <div class="p-2 border rounded bg-white shadow-sm d-flex align-items-center justify-content-between">
-          <div class="fw-bold fs-6">ONE PIECE <span class="text-muted extra-small d-block fw-normal">(ワンピース)</span><a href="/one-piece" class="extra-small text-danger fw-bold text-decoration-none" data-i18n="cat_guide">Buying tips →</a></div>
+          <div class="fw-bold fs-6">ONE PIECE <span class="text-muted extra-small d-block fw-normal">(ワンピース)</span><a href="/one-piece" class="extra-small text-danger fw-bold text-decoration-none">Buying tips →</a></div>
           <div class="d-flex gap-1">
-            <a href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fsearch%252Fcategory%252F2084236680%253Fsort%253Dscore%2526ranking%253Dpopular%2526buynow%253D1%2526isAppraisal%253D1%2526page%253D1%2526lang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-sm btn-danger extra-small fw-bold text-center" style="min-width:6.5rem;">Buy It Now ↗</a>
+            <a data-jm-label="top" data-jm-pos="top" href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fsearch%252Fcategory%252F2084236680%253Fsort%253Dscore%2526ranking%253Dpopular%2526buynow%253D1%2526isAppraisal%253D1%2526page%253D1%2526lang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-sm btn-danger extra-small fw-bold text-center" style="min-width:6.5rem;">Buy It Now ↗</a>
           </div>
         </div>
       </div>
       <div class="col-12 col-md-6">
         <div class="p-2 border rounded bg-white shadow-sm d-flex align-items-center justify-content-between">
-          <div class="fw-bold fs-6">Dragon Ball <span class="text-muted extra-small d-block fw-normal">(ドラゴンボール)</span><a href="/dragon-ball" class="extra-small text-danger fw-bold text-decoration-none" data-i18n="cat_guide">Buying tips →</a></div>
+          <div class="fw-bold fs-6">Dragon Ball <span class="text-muted extra-small d-block fw-normal">(ドラゴンボール)</span><a href="/dragon-ball" class="extra-small text-danger fw-bold text-decoration-none">Buying tips →</a></div>
           <div class="d-flex gap-1">
-            <a href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fsearch%252Fcategory%252F2084064426%253Fsort%253Dscore%2526ranking%253Dpopular%2526buynow%253D1%2526isAppraisal%253D1%2526page%253D1%2526lang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-sm btn-danger extra-small fw-bold text-center" style="min-width:6.5rem;">Buy It Now ↗</a>
+            <a data-jm-label="top" data-jm-pos="top" href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fsearch%252Fcategory%252F2084064426%253Fsort%253Dscore%2526ranking%253Dpopular%2526buynow%253D1%2526isAppraisal%253D1%2526page%253D1%2526lang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-sm btn-danger extra-small fw-bold text-center" style="min-width:6.5rem;">Buy It Now ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="p-2 border rounded bg-white shadow-sm d-flex align-items-center justify-content-between">
+          <div class="fw-bold fs-6">Yu-Gi-Oh! <span class="text-muted extra-small d-block fw-normal">(遊戯王)</span><a href="/yugioh" class="extra-small text-danger fw-bold text-decoration-none">Buying tips →</a></div>
+          <div class="d-flex gap-1">
+            <a data-jm-label="top" data-jm-pos="tile" href="https://tlcafftrax.com/track/clicks/5683/c627c2bc9b0725daf98dec23d62e9e44256749cf63b2a0f90266ba0671401de3c021e7e5593c99616c?t=https%253A%252F%252Fbuyee.jp%252Fitem%252Fcrosssearch%252Fquery%252F%2525E9%252581%25258A%2525E6%252588%2525AF%2525E7%25258E%25258B%253Flang%253Den" target="_blank" rel="noopener sponsored nofollow" class="btn btn-sm btn-danger extra-small fw-bold text-center" style="min-width:6.5rem;">Buy It Now ↗</a>
           </div>
         </div>
       </div>
@@ -175,57 +193,58 @@
   <!-- Proxy guide -->
   <section class="bg-white py-4 border-top">
     <div class="container text-center max-width-800">
-      <h2 class="fw-bold fs-5 mb-2" data-i18n="guide_h">How Proxy Shopping Works</h2>
-      <p class="text-muted extra-small mb-3" data-i18n="guide_p">Many Japanese sellers don't ship overseas. A proxy service buys the item for you in Japan, receives it at its warehouse, and ships it to your country.</p>
+      <h2 class="fw-bold fs-5 mb-2">How Proxy Shopping Works</h2>
+      <p class="text-muted extra-small mb-3">Many Japanese sellers don't ship overseas. A proxy service buys the item for you in Japan, receives it at its warehouse, and ships it to your country.</p>
       <div class="row g-2 mb-3">
-        <div class="col-4"><div class="p-3 border rounded bg-light h-100"><div class="fs-4 mb-1">🔍</div><strong class="d-block extra-small" data-i18n="s1">1. Find & Bid</strong></div></div>
-        <div class="col-4"><div class="p-3 border rounded bg-light h-100"><div class="fs-4 mb-1">📦</div><strong class="d-block extra-small" data-i18n="s2">2. Arrives at Warehouse</strong></div></div>
-        <div class="col-4"><div class="p-3 border rounded bg-light h-100"><div class="fs-4 mb-1">✈️</div><strong class="d-block extra-small" data-i18n="s3">3. International Delivery</strong></div></div>
+        <div class="col-4"><div class="p-3 border rounded bg-light h-100"><div class="fs-4 mb-1">🔍</div><strong class="d-block extra-small">1. Find & Bid</strong></div></div>
+        <div class="col-4"><div class="p-3 border rounded bg-light h-100"><div class="fs-4 mb-1">📦</div><strong class="d-block extra-small">2. Arrives at Warehouse</strong></div></div>
+        <div class="col-4"><div class="p-3 border rounded bg-light h-100"><div class="fs-4 mb-1">✈️</div><strong class="d-block extra-small">3. International Delivery</strong></div></div>
       </div>
-      <a href="/buyee-flow" class="btn btn-outline-dark btn-sm fw-bold" data-i18n="guide_link">See the full step-by-step Buyee guide →</a>
+      <a href="/buyee-flow" class="btn btn-outline-dark btn-sm fw-bold">See the full step-by-step Buyee guide →</a>
     </div>
   </section>
 
   <!-- FAQ -->
   <section class="py-4 container max-width-800 border-top">
-    <h2 class="fw-bold fs-5 text-center mb-3" data-i18n="faq_h">Frequently Asked Questions</h2>
+    <h2 class="fw-bold fs-5 text-center mb-3">Frequently Asked Questions</h2>
     <div class="accordion" id="faqAccordion">
       <div class="accordion-item">
-        <h3 class="accordion-header"><button class="accordion-button collapsed extra-small fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" data-i18n="q1">How can I buy Japanese TCG cards from overseas?</button></h3>
-        <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body extra-small text-muted" data-i18n="a1">Use a proxy shopping service such as Buyee. It bids or buys on Japanese marketplaces for you and ships the item to your address. This site does not sell items itself.</div></div>
+        <h3 class="accordion-header"><button class="accordion-button collapsed extra-small fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">How can I buy Japanese TCG cards from overseas?</button></h3>
+        <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body extra-small text-muted">Use a proxy shopping service such as Buyee. It bids or buys on Japanese marketplaces for you and ships the item to your address. This site does not sell items itself.</div></div>
       </div>
       <div class="accordion-item">
-        <h3 class="accordion-header"><button class="accordion-button collapsed extra-small fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" data-i18n="q2">What fees should I expect?</button></h3>
-        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body extra-small text-muted" data-i18n="a2">Typically: the item price, a proxy service fee, domestic shipping in Japan, international shipping, payment fees, and import duties or taxes in your country. Fees change over time, so check Buyee's official fee page before you bid. This site charges you nothing.</div></div>
+        <h3 class="accordion-header"><button class="accordion-button collapsed extra-small fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">What fees should I expect?</button></h3>
+        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body extra-small text-muted">Typically: the item price, a proxy service fee, domestic shipping in Japan, international shipping, payment fees, and import duties or taxes in your country. Fees change over time, so check Buyee's official fee page before you bid. This site charges you nothing.</div></div>
       </div>
       <div class="accordion-item">
-        <h3 class="accordion-header"><button class="accordion-button collapsed extra-small fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" data-i18n="q3">What does "Appraised" or "Authenticated" mean on a listing?</button></h3>
-        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body extra-small text-muted" data-i18n="a3">This label is set by the seller on the Japanese listing, and it is a self-declaration. This site does not check or guarantee the authenticity or condition of any item. Please review the photos and description on the Buyee listing and make your own decision before you buy.</div></div>
+        <h3 class="accordion-header"><button class="accordion-button collapsed extra-small fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">What does "Appraised" or "Authenticated" mean on a listing?</button></h3>
+        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body extra-small text-muted">This label is set by the seller on the Japanese listing, and it is a self-declaration. This site does not check or guarantee the authenticity or condition of any item. Please review the photos and description on the Buyee listing and make your own decision before you buy.</div></div>
       </div>
       <div class="accordion-item">
-        <h3 class="accordion-header"><button class="accordion-button collapsed extra-small fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" data-i18n="q4">Which payment and shipping options are available?</button></h3>
-        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body extra-small text-muted" data-i18n="a4">Buyee supports major credit cards and other payment methods, and offers several international carriers. Available options depend on your country, so check them on Buyee's site.</div></div>
+        <h3 class="accordion-header"><button class="accordion-button collapsed extra-small fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">Which payment and shipping options are available?</button></h3>
+        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body extra-small text-muted">Buyee supports major credit cards and other payment methods, and offers several international carriers. Available options depend on your country, so check them on Buyee's site.</div></div>
       </div>
     </div>
   </section>
 
+  
   <footer class="bg-dark text-secondary py-4 mt-auto extra-small">
     <div class="container text-center max-width-800">
       <div class="d-flex flex-wrap justify-content-center gap-3 mb-3">
         <a href="/buyee-flow" class="text-secondary text-decoration-none" data-i18n="f_guide">Buying Guide</a>
+        <a href="/guides/aura-seeker-booster-box" class="text-secondary text-decoration-none">Guides</a>
         <a href="/about" class="text-secondary text-decoration-none" data-i18n="f_about">About Us</a>
         <a href="/privacy" class="text-secondary text-decoration-none" data-i18n="f_privacy">Privacy Policy</a>
         <a href="/contact" class="text-secondary text-decoration-none" data-i18n="f_contact">Contact</a>
         <a href="#" id="cookieSettings" class="text-secondary text-decoration-none" data-i18n="f_cookie">Cookie Settings</a>
       </div>
       <p class="mb-2 text-white-50">© 2026 JapanMania. All rights reserved.</p>
-      <p class="text-muted" style="font-size: 0.65rem; max-width: 600px; margin: 0 auto;" data-i18n="f_disc">
-        This site is an independent information guide. We are not affiliated with or endorsed by Buyee or any marketplace, and we do not sell, inspect or ship products. All transactions are handled by the proxy service you choose. Labels such as "Appraised" or "Authenticated" are set by sellers or by third-party systems; this site does not guarantee authenticity or condition.
+      <p class="text-muted" style="font-size: 0.65rem; max-width: 600px; margin: 0 auto;">
+        This site is an independent information guide. We are not affiliated with or endorsed by any proxy service, card publishers or any marketplace. Weekly reports summarize publicly available information and may change after publication.
       </p>
     </div>
   </footer>
 
-  <!-- Cookie consent banner (EU visitors) -->
   <div id="cookieBanner" class="cookie-banner shadow-lg" role="dialog" aria-live="polite" hidden>
     <div class="container max-width-800 d-flex flex-column flex-sm-row align-items-sm-center gap-2 py-3">
       <div class="small flex-grow-1" data-i18n="cb_text">We use analytics cookies to understand how visitors use this site. You can accept or reject them.</div>
@@ -237,332 +256,7 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Translations (English is taken from the HTML itself) -->
-  <script>
-  const I18N = {
-    "zh-TW": {
-      buy_h:"在Buyee找日本新品", buy_all:"在整個Buyee搜尋 →", buy_note:"商品與價格隨時變動。購買前請在Buyee確認照片與說明。",
-      nav_home:"首頁", nav_wk:"每週報告", wk_h:"本週日本動態", wk_p:"每週整理日本卡牌消息：哪些是官方資訊、哪些只是報導、哪些仍不明確。", wk_link:"閱讀每週報告 →", nav_pk:"寶可夢", nav_db:"七龍珠", cat_guide:"購買攻略 →",
-      f_guide:"購買指南",
-      title:"JapanMania | 日本TCG新聞與代購指南",
-      desc:"每週整理日本集換式卡牌消息，並介紹如何透過Buyee代購服務從日本購買寶可夢、ONE PIECE及七龍珠卡牌。",
-      tagline:"每週報告與代購指南",
-      aff:"*本站含有聯盟行銷連結。若您透過Buyee購買，我們可能會獲得佣金，您無需支付額外費用。",
-      notice:"「已鑑定」「已認證」等標籤由賣家或Buyee系統設定。本站不保證商品的真偽或狀態。購買前請在Buyee確認商品頁面並自行判斷。",
-      cat_h:"在Buyee瀏覽日本TCG分類", site_h1:"日本TCG每週報告與購買指南",
-      buynow:"直購", auctions:"拍賣",
-      guide_h:"代購如何運作",
-      guide_p:"許多日本賣家不寄送海外。代購服務會替您在日本購買商品，送到倉庫後再寄送到您的國家。",
-      s1:"1. 搜尋與出價", s2:"2. 抵達倉庫", s3:"3. 國際配送",
-      guide_link:"查看完整的Buyee購買步驟 →", first_link:"第一次從日本購買？先看購買流程 →",
-      faq_h:"常見問題",
-      q1:"如何從海外購買日本TCG卡片？",
-      a1:"使用Buyee等代購服務。它會替您在日本的網站出價或購買，並將商品寄送到您的地址。本站本身不販售商品。",
-      q2:"需要支付哪些費用？",
-      a2:"一般包括：商品價格、代購手續費、日本國內運費、國際運費、付款手續費，以及您所在國家的進口關稅或稅金。費用會隨時間變動，出價前請查看Buyee官方費用頁面。本站不向您收取任何費用。",
-      q3:"商品頁面上的「已鑑定」或「已認證」是什麼意思？",
-      a3:"此標籤由日本商品頁面的賣家設定，屬於自行聲明。本站不檢查也不保證任何商品的真偽或狀態。購買前請查看Buyee商品頁面上的照片與說明並自行判斷。",
-      q4:"有哪些付款與配送方式？",
-      a4:"Buyee支援主要信用卡及其他付款方式，並提供多家國際物流業者。可用選項依國家而異，請在Buyee網站上確認。",
-      f_about:"關於我們", f_privacy:"隱私權政策", f_contact:"聯絡我們", f_cookie:"Cookie設定",
-      f_disc:"本站為獨立的資訊指南。我們與Buyee或任何購物平台無關，也未獲其背書，且不販售、檢查或寄送商品。所有交易均由您選擇的代購服務處理。「已鑑定」「已認證」等標籤由賣家或第三方系統設定，本站不保證真偽或狀態。",
-      about_t:"關於我們",
-      about_b:"JapanMania由日本的一位獨立開發者經營。我們每週整理日本集換式卡牌的消息，並說明海外收藏家如何透過代購服務購買。",
-      priv_t:"隱私權政策與聯盟行銷聲明",
-      p_info_l:"我們收集的資訊：", p_info:"若您聯絡我們，我們會收到您寄送的電子郵件地址與訊息，僅用於回覆。",
-      p_an_l:"分析：", p_an:"我們使用會設定Cookie的Google Analytics來了解訪客如何使用本站。資料為彙總資料，不會用於識別您的身分。來自歐洲經濟區、英國及瑞士的訪客會先被詢問是否同意，只有在您接受後才會設定分析Cookie。您可隨時透過頁面底部的「Cookie設定」變更選擇。",
-      p_aff_l:"聯盟行銷連結：", p_aff:"部分前往Buyee的連結為聯盟行銷連結。若您點擊後購買，我們可能會獲得佣金，您無需支付額外費用。聯盟計畫可能使用Cookie追蹤推薦來源。",
-      p_3p_l:"第三方網站：", p_3p:"購買是在擁有各自隱私權政策的外部網站上進行。我們不對其做法負責。",
-      p_ct_l:"聯絡方式：", p_ct:"如有隱私權相關問題，請使用本站的聯絡表單。",
-      contact_t:"聯絡我們", c_email:"您的電子郵件", c_msg:"訊息", c_ph:"請輸入訊息...", c_send:"送出訊息",
-      cb_text:"我們使用分析用Cookie來了解訪客如何使用本站。您可以選擇接受或拒絕。", cb_accept:"接受", cb_reject:"拒絕"
-    },
-    "zh-CN": {
-      buy_h:"在Buyee找日本新品", buy_all:"在整个Buyee搜索 →", buy_note:"商品和价格随时变化。购买前请在Buyee确认照片和说明。",
-      nav_home:"首页", nav_wk:"每周报告", wk_h:"本周日本动态", wk_p:"每周整理日本卡牌消息：哪些是官方信息、哪些只是报道、哪些仍不明确。", wk_link:"阅读每周报告 →", nav_pk:"宝可梦", nav_db:"龙珠", cat_guide:"购买攻略 →",
-      f_guide:"购买指南",
-      title:"JapanMania | 日本TCG新闻与代购指南",
-      desc:"每周整理日本集换式卡牌消息，并介绍如何通过Buyee代购服务从日本购买宝可梦、ONE PIECE及龙珠卡牌。",
-      tagline:"每周报告与代购指南",
-      aff:"*本站包含联盟推广链接。如果您通过Buyee购买，我们可能会获得佣金，您无需支付额外费用。",
-      notice:"“已鉴定”“已认证”等标签由卖家或Buyee系统设置。本站不保证商品的真伪或品相。购买前请在Buyee确认商品页面并自行判断。",
-      cat_h:"在Buyee浏览日本TCG分类", site_h1:"日本TCG每周报告与购买指南",
-      buynow:"一口价", auctions:"拍卖",
-      guide_h:"代购如何运作",
-      guide_p:"许多日本卖家不发货到海外。代购服务会替您在日本购买商品，送到其仓库后再寄送到您的国家。",
-      s1:"1. 搜索与出价", s2:"2. 到达仓库", s3:"3. 国际配送",
-      guide_link:"查看完整的Buyee购买步骤 →", first_link:"第一次从日本购买？先看购买流程 →",
-      faq_h:"常见问题",
-      q1:"如何从海外购买日本TCG卡牌？",
-      a1:"使用Buyee等代购服务。它会替您在日本的平台出价或购买，并将商品寄送到您的地址。本站本身不销售商品。",
-      q2:"需要支付哪些费用？",
-      a2:"通常包括：商品价格、代购服务费、日本国内运费、国际运费、支付手续费，以及您所在国家的进口关税或税费。费用会随时间变化，出价前请查看Buyee官方费用页面。本站不向您收取任何费用。",
-      q3:"商品页面上的“已鉴定”或“已认证”是什么意思？",
-      a3:"该标签由日本商品页面的卖家设置，属于自我声明。本站不检查也不保证任何商品的真伪或品相。购买前请查看Buyee商品页面上的照片和说明并自行判断。",
-      q4:"有哪些支付和配送方式？",
-      a4:"Buyee支持主流信用卡及其他支付方式，并提供多家国际物流商。可用选项因国家而异，请在Buyee网站上确认。",
-      f_about:"关于我们", f_privacy:"隐私政策", f_contact:"联系我们", f_cookie:"Cookie设置",
-      f_disc:"本站是独立的信息指南。我们与Buyee或任何购物平台无关联，也未获其认可，且不销售、检查或寄送商品。所有交易均由您选择的代购服务处理。“已鉴定”“已认证”等标签由卖家或第三方系统设置，本站不保证真伪或品相。",
-      about_t:"关于我们",
-      about_b:"JapanMania由日本的一位独立开发者运营。我们每周整理日本集换式卡牌的消息，并介绍海外收藏者如何通过代购服务购买。",
-      priv_t:"隐私政策与联盟推广声明",
-      p_info_l:"我们收集的信息：", p_info:"如果您联系我们，我们会收到您发送的电子邮箱地址和消息，仅用于回复。",
-      p_an_l:"数据分析：", p_an:"我们使用会设置Cookie的Google Analytics来了解访客如何使用本站。数据为汇总数据，不会用于识别您的身份。来自欧洲经济区、英国和瑞士的访客会先被征求同意，只有在您接受后才会设置分析Cookie。您可随时通过页面底部的“Cookie设置”更改选择。",
-      p_aff_l:"联盟推广链接：", p_aff:"部分指向Buyee的链接为联盟推广链接。如果您点击后购买，我们可能会获得佣金，您无需支付额外费用。联盟计划可能使用Cookie追踪推荐来源。",
-      p_3p_l:"第三方网站：", p_3p:"购买在拥有各自隐私政策的外部网站上进行。我们不对其做法负责。",
-      p_ct_l:"联系方式：", p_ct:"如有隐私相关问题，请使用本站的联系表单。",
-      contact_t:"联系我们", c_email:"您的邮箱", c_msg:"消息", c_ph:"请输入消息...", c_send:"发送消息",
-      cb_text:"我们使用分析Cookie来了解访客如何使用本站。您可以选择接受或拒绝。", cb_accept:"接受", cb_reject:"拒绝"
-    },
-    "es": {
-      buy_h:"Novedades de Japón en Buyee", buy_all:"Buscar en todo Buyee →", buy_note:"Los anuncios y precios cambian constantemente. Revisa las fotos y la descripción en Buyee antes de comprar.",
-      nav_home:"Inicio", nav_wk:"Informe semanal", wk_h:"Esta semana en Japón", wk_p:"Resumen semanal de noticias de cartas en Japón: qué es oficial, qué solo se ha informado y qué sigue sin estar claro.", wk_link:"Leer el informe semanal →", nav_pk:"Pokémon", nav_db:"Dragon Ball", cat_guide:"Consejos de compra →",
-      f_guide:"Guía de compra",
-      title:"JapanMania | Noticias TCG de Japón y guía de compra por proxy",
-      desc:"Noticias semanales de cartas coleccionables japonesas y una guía para comprar cartas Pokémon, ONE PIECE y Dragon Ball desde Japón con el servicio proxy Buyee.",
-      tagline:"Informe semanal y guía proxy",
-      aff:"*Este sitio contiene enlaces de afiliado. Podemos recibir una comisión si compras a través de Buyee, sin coste adicional para ti.",
-      notice:"Etiquetas como «Tasado» o «Autenticado» las asigna el vendedor o el sistema de Buyee. Este sitio no garantiza la autenticidad ni el estado. Revisa el anuncio en Buyee y decide por tu cuenta antes de comprar.",
-      cat_h:"Explora categorías de TCG japonés en Buyee", site_h1:"Informe semanal de TCG de Japón y guía de compra",
-      buynow:"Compra inmediata", auctions:"Subastas",
-      guide_h:"Cómo funciona la compra por proxy",
-      guide_p:"Muchos vendedores japoneses no envían al extranjero. Un servicio proxy compra el artículo por ti en Japón, lo recibe en su almacén y lo envía a tu país.",
-      s1:"1. Busca y puja", s2:"2. Llega al almacén", s3:"3. Envío internacional",
-      guide_link:"Ver la guía paso a paso de Buyee →", first_link:"¿Primera vez comprando en Japón? Mira cómo funciona →",
-      faq_h:"Preguntas frecuentes",
-      q1:"¿Cómo puedo comprar cartas TCG japonesas desde el extranjero?",
-      a1:"Usa un servicio de compra por proxy como Buyee. Puja o compra por ti en plataformas japonesas y envía el artículo a tu dirección. Este sitio no vende artículos.",
-      q2:"¿Qué costes debo esperar?",
-      a2:"Normalmente: el precio del artículo, una comisión del proxy, el envío nacional en Japón, el envío internacional, comisiones de pago y aranceles o impuestos de tu país. Las tarifas cambian con el tiempo, así que consulta la página oficial de tarifas de Buyee antes de pujar. Este sitio no te cobra nada.",
-      q3:"¿Qué significa «Tasado» o «Autenticado» en un anuncio?",
-      a3:"Esta etiqueta la pone el vendedor en el anuncio japonés y es una autodeclaración. Este sitio no comprueba ni garantiza la autenticidad o el estado de ningún artículo. Revisa las fotos y la descripción del anuncio en Buyee y decide por tu cuenta antes de comprar.",
-      q4:"¿Qué opciones de pago y envío hay?",
-      a4:"Buyee acepta las principales tarjetas de crédito y otros métodos de pago, y ofrece varias empresas de envío internacional. Las opciones dependen de tu país, así que consúltalas en la web de Buyee.",
-      f_about:"Quiénes somos", f_privacy:"Política de privacidad", f_contact:"Contacto", f_cookie:"Configuración de cookies",
-      f_disc:"Este sitio es una guía de información independiente. No estamos afiliados a Buyee ni a ningún marketplace, ni contamos con su respaldo, y no vendemos, inspeccionamos ni enviamos productos. Todas las transacciones las gestiona el servicio proxy que elijas. Etiquetas como «Tasado» o «Autenticado» las asignan los vendedores o sistemas de terceros; este sitio no garantiza la autenticidad ni el estado.",
-      about_t:"Quiénes somos",
-      about_b:"JapanMania lo gestiona un desarrollador independiente en Japón. Cada semana resumimos las noticias de cartas coleccionables japonesas y explicamos cómo los coleccionistas del extranjero pueden comprarlas mediante servicios proxy.",
-      priv_t:"Política de privacidad y aviso de afiliados",
-      p_info_l:"Información que recopilamos:", p_info:"Si nos contactas, recibimos el correo electrónico y el mensaje que envías. Solo los usamos para responderte.",
-      p_an_l:"Analítica:", p_an:"Usamos Google Analytics, que utiliza cookies, para entender cómo se usa este sitio. Los datos son agregados y no se usan para identificarte. A los visitantes del EEE, el Reino Unido y Suiza se les pide su consentimiento primero, y las cookies de analítica solo se activan si aceptas. Puedes cambiar tu elección en cualquier momento en «Configuración de cookies», al pie de la página.",
-      p_aff_l:"Enlaces de afiliado:", p_aff:"Algunos enlaces a Buyee son de afiliado. Si compras después de hacer clic en uno, podemos recibir una comisión sin coste adicional para ti. El programa de afiliados puede usar cookies para registrar las referencias.",
-      p_3p_l:"Sitios de terceros:", p_3p:"Las compras se realizan en sitios externos con sus propias políticas de privacidad. No somos responsables de sus prácticas.",
-      p_ct_l:"Contacto:", p_ct:"Para consultas sobre privacidad, usa el formulario de contacto de este sitio.",
-      contact_t:"Contáctanos", c_email:"Tu correo electrónico", c_msg:"Mensaje", c_ph:"Escribe tu mensaje...", c_send:"Enviar mensaje",
-      cb_text:"Usamos cookies de analítica para entender cómo se usa este sitio. Puedes aceptarlas o rechazarlas.", cb_accept:"Aceptar", cb_reject:"Rechazar"
-    },
-    "fr": {
-      buy_h:"Les nouveautés japonaises sur Buyee", buy_all:"Chercher sur tout Buyee →", buy_note:"Les annonces et les prix changent en permanence. Vérifiez les photos et la description sur Buyee avant d'acheter.",
-      nav_home:"Accueil", nav_wk:"Rapport hebdo", wk_h:"Cette semaine au Japon", wk_p:"Le point hebdomadaire sur les cartes au Japon : ce qui est officiel, ce qui est seulement rapporté et ce qui reste flou.", wk_link:"Lire le rapport hebdo →", nav_pk:"Pokémon", nav_db:"Dragon Ball", cat_guide:"Conseils d'achat →",
-      f_guide:"Guide d'achat",
-      title:"JapanMania | Actus TCG du Japon et guide des services proxy",
-      desc:"Les actus hebdomadaires des cartes à collectionner japonaises et un guide pour acheter des cartes Pokémon, ONE PIECE et Dragon Ball au Japon via le service proxy Buyee.",
-      tagline:"Rapport hebdo et guide proxy",
-      aff:"*Ce site contient des liens d'affiliation. Nous pouvons percevoir une commission si vous achetez via Buyee, sans frais supplémentaires pour vous.",
-      notice:"Les mentions comme « Expertisé » ou « Authentifié » sont attribuées par le vendeur ou par le système de Buyee. Ce site ne garantit ni l'authenticité ni l'état. Vérifiez l'annonce sur Buyee et décidez par vous-même avant d'acheter.",
-      cat_h:"Parcourir les catégories TCG japonaises sur Buyee", site_h1:"Rapport hebdo TCG du Japon et guide d'achat",
-      buynow:"Achat immédiat", auctions:"Enchères",
-      guide_h:"Comment fonctionne l'achat via proxy",
-      guide_p:"Beaucoup de vendeurs japonais n'expédient pas à l'étranger. Un service proxy achète l'article pour vous au Japon, le reçoit dans son entrepôt et l'expédie dans votre pays.",
-      s1:"1. Chercher et enchérir", s2:"2. Arrivée à l'entrepôt", s3:"3. Livraison internationale",
-      guide_link:"Voir le guide Buyee étape par étape →", first_link:"Premier achat au Japon ? Voir comment ça marche →",
-      faq_h:"Questions fréquentes",
-      q1:"Comment acheter des cartes TCG japonaises depuis l'étranger ?",
-      a1:"Utilisez un service d'achat proxy comme Buyee. Il enchérit ou achète pour vous sur les plateformes japonaises et expédie l'article à votre adresse. Ce site ne vend pas d'articles.",
-      q2:"Quels frais prévoir ?",
-      a2:"En général : le prix de l'article, des frais de service proxy, la livraison au Japon, la livraison internationale, des frais de paiement et les droits ou taxes d'importation de votre pays. Les tarifs évoluent, consultez donc la page officielle des frais de Buyee avant d'enchérir. Ce site ne vous facture rien.",
-      q3:"Que signifie « Expertisé » ou « Authentifié » sur une annonce ?",
-      a3:"Cette mention est ajoutée par le vendeur sur l'annonce japonaise et relève de sa propre déclaration. Ce site ne vérifie ni ne garantit l'authenticité ou l'état d'aucun article. Examinez les photos et la description sur Buyee et décidez par vous-même avant d'acheter.",
-      q4:"Quels modes de paiement et de livraison sont disponibles ?",
-      a4:"Buyee accepte les principales cartes bancaires et d'autres moyens de paiement, et propose plusieurs transporteurs internationaux. Les options dépendent de votre pays ; vérifiez-les sur le site de Buyee.",
-      f_about:"À propos", f_privacy:"Politique de confidentialité", f_contact:"Contact", f_cookie:"Paramètres des cookies",
-      f_disc:"Ce site est un guide d'information indépendant. Nous ne sommes ni affiliés à Buyee ou à une plateforme de vente, ni soutenus par eux, et nous ne vendons, n'inspectons ni n'expédions de produits. Toutes les transactions sont gérées par le service proxy de votre choix. Les mentions comme « Expertisé » ou « Authentifié » sont attribuées par les vendeurs ou des systèmes tiers ; ce site ne garantit ni l'authenticité ni l'état.",
-      about_t:"À propos",
-      about_b:"JapanMania est géré par un développeur indépendant au Japon. Chaque semaine, nous faisons le point sur l'actualité des cartes à collectionner japonaises et expliquons comment les collectionneurs à l'étranger peuvent les acheter via des services proxy.",
-      priv_t:"Politique de confidentialité et mention d'affiliation",
-      p_info_l:"Données collectées :", p_info:"Si vous nous contactez, nous recevons l'adresse e-mail et le message que vous envoyez. Nous les utilisons uniquement pour vous répondre.",
-      p_an_l:"Mesure d'audience :", p_an:"Nous utilisons Google Analytics, qui dépose des cookies, pour comprendre comment ce site est utilisé. Les données sont agrégées et ne servent pas à vous identifier. Les visiteurs de l'EEE, du Royaume-Uni et de la Suisse sont d'abord invités à donner leur consentement, et les cookies de mesure ne sont déposés que si vous acceptez. Vous pouvez modifier votre choix à tout moment via « Paramètres des cookies » en bas de page.",
-      p_aff_l:"Liens d'affiliation :", p_aff:"Certains liens vers Buyee sont des liens d'affiliation. Si vous achetez après avoir cliqué sur l'un d'eux, nous pouvons percevoir une commission sans frais supplémentaires pour vous. Le programme d'affiliation peut utiliser des cookies pour suivre les recommandations.",
-      p_3p_l:"Sites tiers :", p_3p:"Les achats sont effectués sur des sites externes qui ont leurs propres politiques de confidentialité. Nous ne sommes pas responsables de leurs pratiques.",
-      p_ct_l:"Contact :", p_ct:"Pour toute question sur la confidentialité, utilisez le formulaire de contact de ce site.",
-      contact_t:"Nous contacter", c_email:"Votre e-mail", c_msg:"Message", c_ph:"Saisissez votre message...", c_send:"Envoyer",
-      cb_text:"Nous utilisons des cookies de mesure d'audience pour comprendre comment ce site est utilisé. Vous pouvez les accepter ou les refuser.", cb_accept:"Accepter", cb_reject:"Refuser"
-    },
-    "de": {
-      buy_h:"Neuheiten aus Japan auf Buyee", buy_all:"Ganz Buyee durchsuchen →", buy_note:"Angebote und Preise ändern sich ständig. Prüfe vor dem Kauf Fotos und Beschreibung auf Buyee.",
-      nav_home:"Startseite", nav_wk:"Wochenbericht", wk_h:"Diese Woche in Japan", wk_p:"Wöchentlicher Überblick über Kartennews aus Japan: was offiziell ist, was nur berichtet wird und was noch unklar ist.", wk_link:"Wochenbericht lesen →", nav_pk:"Pokémon", nav_db:"Dragon Ball", cat_guide:"Kauftipps →",
-      f_guide:"Kaufratgeber",
-      title:"JapanMania | TCG-News aus Japan & Proxy-Ratgeber",
-      desc:"Wöchentliche News zu japanischen Sammelkarten und ein Ratgeber, wie du Pokémon-, ONE-PIECE- und Dragon-Ball-Karten über den Proxy-Dienst Buyee in Japan kaufst.",
-      tagline:"Wochenbericht & Proxy-Ratgeber",
-      aff:"*Diese Website enthält Affiliate-Links. Wenn du über Buyee kaufst, erhalten wir möglicherweise eine Provision – für dich ohne Mehrkosten.",
-      notice:"Kennzeichnungen wie „Geprüft“ oder „Authentifiziert“ werden vom Verkäufer oder vom System von Buyee vergeben. Diese Website garantiert weder Echtheit noch Zustand. Prüfe das Angebot auf Buyee und entscheide selbst, bevor du kaufst.",
-      cat_h:"Japanische TCG-Kategorien auf Buyee durchsuchen", site_h1:"Japan-TCG-Wochenbericht und Kaufratgeber",
-      buynow:"Sofortkauf", auctions:"Auktionen",
-      guide_h:"So funktioniert Proxy-Shopping",
-      guide_p:"Viele japanische Verkäufer versenden nicht ins Ausland. Ein Proxy-Dienst kauft den Artikel für dich in Japan, nimmt ihn in seinem Lager an und schickt ihn in dein Land.",
-      s1:"1. Suchen & bieten", s2:"2. Ankunft im Lager", s3:"3. Internationaler Versand",
-      guide_link:"Zur Schritt-für-Schritt-Anleitung für Buyee →", first_link:"Zum ersten Mal in Japan kaufen? So funktioniert es →",
-      faq_h:"Häufige Fragen",
-      q1:"Wie kann ich japanische TCG-Karten aus dem Ausland kaufen?",
-      a1:"Nutze einen Proxy-Dienst wie Buyee. Er bietet oder kauft für dich auf japanischen Marktplätzen und schickt den Artikel an deine Adresse. Diese Website verkauft selbst keine Artikel.",
-      q2:"Mit welchen Kosten muss ich rechnen?",
-      a2:"In der Regel: Artikelpreis, Proxy-Servicegebühr, Inlandsversand in Japan, internationaler Versand, Zahlungsgebühren sowie Einfuhrzölle oder Steuern in deinem Land. Die Gebühren ändern sich mit der Zeit, prüfe daher vor dem Bieten die offizielle Gebührenseite von Buyee. Diese Website berechnet dir nichts.",
-      q3:"Was bedeutet „Geprüft“ oder „Authentifiziert“ in einem Angebot?",
-      a3:"Diese Kennzeichnung setzt der Verkäufer im japanischen Angebot, es handelt sich um eine Selbstauskunft. Diese Website prüft oder garantiert weder Echtheit noch Zustand eines Artikels. Sieh dir Fotos und Beschreibung im Angebot auf Buyee an und entscheide selbst, bevor du kaufst.",
-      q4:"Welche Zahlungs- und Versandoptionen gibt es?",
-      a4:"Buyee akzeptiert gängige Kreditkarten und weitere Zahlungsmethoden und bietet mehrere internationale Versanddienstleister an. Die verfügbaren Optionen hängen von deinem Land ab – prüfe sie auf der Website von Buyee.",
-      f_about:"Über uns", f_privacy:"Datenschutz", f_contact:"Kontakt", f_cookie:"Cookie-Einstellungen",
-      f_disc:"Diese Website ist ein unabhängiger Informationsratgeber. Wir sind weder mit Buyee noch mit einem Marktplatz verbunden oder von ihnen unterstützt und verkaufen, prüfen oder versenden keine Produkte. Alle Transaktionen werden über den von dir gewählten Proxy-Dienst abgewickelt. Kennzeichnungen wie „Geprüft“ oder „Authentifiziert“ stammen von Verkäufern oder Drittsystemen; diese Website garantiert weder Echtheit noch Zustand.",
-      about_t:"Über uns",
-      about_b:"JapanMania wird von einem unabhängigen Entwickler in Japan betrieben. Wir fassen jede Woche die News zu japanischen Sammelkarten zusammen und erklären, wie Sammler im Ausland sie über Proxy-Dienste kaufen können.",
-      priv_t:"Datenschutzerklärung & Affiliate-Hinweis",
-      p_info_l:"Erhobene Daten:", p_info:"Wenn du uns kontaktierst, erhalten wir deine E-Mail-Adresse und Nachricht. Wir verwenden sie nur, um zu antworten.",
-      p_an_l:"Analyse:", p_an:"Wir nutzen Google Analytics, das Cookies verwendet, um zu verstehen, wie diese Website genutzt wird. Die Daten werden zusammengefasst und nicht zu deiner Identifizierung verwendet. Besucher aus dem EWR, dem Vereinigten Königreich und der Schweiz werden zuerst um Einwilligung gebeten; Analyse-Cookies werden nur gesetzt, wenn du zustimmst. Du kannst deine Wahl jederzeit über „Cookie-Einstellungen“ unten auf der Seite ändern.",
-      p_aff_l:"Affiliate-Links:", p_aff:"Einige Links zu Buyee sind Affiliate-Links. Wenn du nach einem Klick kaufst, erhalten wir möglicherweise eine Provision – für dich ohne Mehrkosten. Das Partnerprogramm kann Cookies verwenden, um Empfehlungen zu erfassen.",
-      p_3p_l:"Websites Dritter:", p_3p:"Käufe erfolgen auf externen Websites mit eigenen Datenschutzrichtlinien. Für deren Praktiken sind wir nicht verantwortlich.",
-      p_ct_l:"Kontakt:", p_ct:"Für Fragen zum Datenschutz nutze das Kontaktformular dieser Website.",
-      contact_t:"Kontakt", c_email:"Deine E-Mail", c_msg:"Nachricht", c_ph:"Deine Nachricht...", c_send:"Nachricht senden",
-      cb_text:"Wir verwenden Analyse-Cookies, um zu verstehen, wie diese Website genutzt wird. Du kannst sie akzeptieren oder ablehnen.", cb_accept:"Akzeptieren", cb_reject:"Ablehnen"
-    },
-    "ko": {
-      buy_h:"Buyee에서 찾는 일본 신작", buy_all:"Buyee 전체에서 검색 →", buy_note:"상품과 가격은 수시로 바뀝니다. 구매 전 Buyee에서 사진과 설명을 확인하세요.",
-      nav_home:"홈", nav_wk:"주간 리포트", wk_h:"이번 주 일본 소식", wk_p:"일본 카드 소식을 매주 정리합니다: 공식 정보, 보도된 내용, 아직 불확실한 내용.", wk_link:"주간 리포트 보기 →", nav_pk:"포켓몬", nav_db:"드래곤볼", cat_guide:"구매 팁 →",
-      f_guide:"구매 가이드",
-      title:"JapanMania | 일본 TCG 뉴스 & 구매대행 가이드",
-      desc:"매주 일본 트레이딩 카드 소식을 정리하고, 구매대행 서비스 Buyee로 일본에서 포켓몬·ONE PIECE·드래곤볼 카드를 사는 방법을 안내합니다.",
-      tagline:"주간 리포트 & 구매대행 가이드",
-      aff:"*이 사이트에는 제휴 링크가 포함되어 있습니다. Buyee를 통해 구매하시면 추가 비용 없이 저희가 수수료를 받을 수 있습니다.",
-      notice:"'감정 완료', '인증됨' 등의 표시는 판매자 또는 Buyee 시스템이 설정한 것입니다. 이 사이트는 진품 여부나 상태를 보증하지 않습니다. 구매 전 Buyee에서 상품 페이지를 확인하고 직접 판단해 주세요.",
-      cat_h:"Buyee에서 일본 TCG 카테고리 둘러보기", site_h1:"일본 TCG 주간 리포트 및 구매 가이드",
-      buynow:"즉시구매", auctions:"경매",
-      guide_h:"구매대행 이용 방법",
-      guide_p:"많은 일본 판매자는 해외 배송을 하지 않습니다. 구매대행 서비스가 일본에서 대신 구매해 자사 창고로 받은 뒤 고객님의 국가로 발송합니다.",
-      s1:"1. 검색 & 입찰", s2:"2. 창고 도착", s3:"3. 국제 배송",
-      guide_link:"Buyee 구매 단계 자세히 보기 →", first_link:"일본에서 처음 구매하시나요? 구매 방법 보기 →",
-      faq_h:"자주 묻는 질문",
-      q1:"해외에서 일본 TCG 카드를 어떻게 구매하나요?",
-      a1:"Buyee 같은 구매대행 서비스를 이용하세요. 일본 마켓에서 대신 입찰하거나 구매한 뒤 고객님의 주소로 보내 줍니다. 이 사이트는 직접 상품을 판매하지 않습니다.",
-      q2:"어떤 비용이 드나요?",
-      a2:"일반적으로 상품 가격, 구매대행 수수료, 일본 국내 배송비, 국제 배송비, 결제 수수료, 그리고 거주 국가의 수입 관세나 세금이 있습니다. 요금은 바뀔 수 있으니 입찰 전에 Buyee 공식 요금 페이지를 확인하세요. 이 사이트는 어떤 비용도 청구하지 않습니다.",
-      q3:"상품 페이지의 '감정 완료' 또는 '인증됨'은 무슨 뜻인가요?",
-      a3:"이 표시는 일본 상품 페이지에서 판매자가 설정한 것으로, 판매자의 자체 신고입니다. 이 사이트는 어떤 상품의 진품 여부나 상태도 확인하거나 보증하지 않습니다. 구매 전 Buyee 상품 페이지의 사진과 설명을 확인하고 직접 판단해 주세요.",
-      q4:"어떤 결제 및 배송 방법을 이용할 수 있나요?",
-      a4:"Buyee는 주요 신용카드와 기타 결제 수단을 지원하며, 여러 국제 배송사를 제공합니다. 이용 가능한 옵션은 국가마다 다르므로 Buyee 사이트에서 확인하세요.",
-      f_about:"소개", f_privacy:"개인정보 처리방침", f_contact:"문의", f_cookie:"쿠키 설정",
-      f_disc:"이 사이트는 독립적인 정보 가이드입니다. Buyee나 어떤 마켓과도 제휴 관계가 아니며 보증을 받지도 않았고, 상품을 판매·검수·배송하지 않습니다. 모든 거래는 고객님이 선택한 구매대행 서비스가 처리합니다. '감정 완료', '인증됨' 등의 표시는 판매자나 제3자 시스템이 설정한 것이며, 이 사이트는 진품 여부나 상태를 보증하지 않습니다.",
-      about_t:"소개",
-      about_b:"JapanMania는 일본의 개인 개발자가 운영합니다. 매주 일본 트레이딩 카드 소식을 정리하고, 해외 컬렉터가 구매대행 서비스로 구매하는 방법을 안내합니다.",
-      priv_t:"개인정보 처리방침 및 제휴 고지",
-      p_info_l:"수집하는 정보:", p_info:"문의를 보내시면 이메일 주소와 메시지를 받게 되며, 답변 용도로만 사용합니다.",
-      p_an_l:"분석:", p_an:"사이트 이용 방식을 파악하기 위해 쿠키를 사용하는 Google Analytics를 이용합니다. 데이터는 집계되며 개인 식별에 사용되지 않습니다. EEA, 영국, 스위스 방문자에게는 먼저 동의를 구하며, 동의하신 경우에만 분석 쿠키가 설정됩니다. 페이지 하단의 '쿠키 설정'에서 언제든지 선택을 변경할 수 있습니다.",
-      p_aff_l:"제휴 링크:", p_aff:"Buyee로 연결되는 일부 링크는 제휴 링크입니다. 클릭 후 구매하시면 추가 비용 없이 저희가 수수료를 받을 수 있습니다. 제휴 프로그램은 추천 추적을 위해 쿠키를 사용할 수 있습니다.",
-      p_3p_l:"외부 사이트:", p_3p:"구매는 자체 개인정보 처리방침을 가진 외부 사이트에서 이루어집니다. 저희는 해당 사이트의 운영에 책임지지 않습니다.",
-      p_ct_l:"문의:", p_ct:"개인정보 관련 문의는 이 사이트의 문의 양식을 이용해 주세요.",
-      contact_t:"문의하기", c_email:"이메일", c_msg:"메시지", c_ph:"메시지를 입력하세요...", c_send:"보내기",
-      cb_text:"사이트 이용 방식을 파악하기 위해 분석 쿠키를 사용합니다. 동의하거나 거부할 수 있습니다.", cb_accept:"동의", cb_reject:"거부"
-    },
-    "th": {
-      buy_h:"สินค้าใหม่จากญี่ปุ่นบน Buyee", buy_all:"ค้นหาทั้งหมดบน Buyee →", buy_note:"รายการสินค้าและราคาเปลี่ยนแปลงตลอดเวลา โปรดตรวจสอบรูปภาพและรายละเอียดบน Buyee ก่อนซื้อ",
-      nav_home:"หน้าแรก", nav_wk:"รายงานประจำสัปดาห์", wk_h:"สัปดาห์นี้ในญี่ปุ่น", wk_p:"สรุปข่าวการ์ดจากญี่ปุ่นทุกสัปดาห์: อะไรเป็นทางการ อะไรเป็นเพียงรายงาน และอะไรยังไม่ชัดเจน", wk_link:"อ่านรายงานประจำสัปดาห์ →", nav_pk:"โปเกมอน", nav_db:"ดราก้อนบอล", cat_guide:"เคล็ดลับการซื้อ →",
-      f_guide:"คู่มือการซื้อ",
-      title:"JapanMania | ข่าว TCG ญี่ปุ่นและคู่มือสั่งซื้อผ่านตัวแทน",
-      desc:"ข่าวการ์ดสะสมญี่ปุ่นประจำสัปดาห์ และคู่มือการซื้อการ์ดโปเกมอน ONE PIECE และดราก้อนบอลจากญี่ปุ่นผ่านบริการตัวแทน Buyee",
-      tagline:"รายงานประจำสัปดาห์และคู่มือสั่งซื้อผ่านตัวแทน",
-      aff:"*เว็บไซต์นี้มีลิงก์แอฟฟิลิเอต เราอาจได้รับค่าคอมมิชชันหากคุณซื้อสินค้าผ่าน Buyee โดยคุณไม่ต้องเสียค่าใช้จ่ายเพิ่ม",
-      notice:"ป้ายกำกับเช่น “ผ่านการประเมิน” หรือ “ยืนยันของแท้” ถูกกำหนดโดยผู้ขายหรือระบบของ Buyee เว็บไซต์นี้ไม่รับประกันความเป็นของแท้หรือสภาพสินค้า โปรดตรวจสอบรายการสินค้าบน Buyee และตัดสินใจด้วยตนเองก่อนซื้อ",
-      cat_h:"เลือกดูหมวดหมู่ TCG ญี่ปุ่นบน Buyee", site_h1:"รายงานประจำสัปดาห์ TCG ญี่ปุ่นและคู่มือการซื้อ",
-      buynow:"ซื้อทันที", auctions:"ประมูล",
-      guide_h:"การสั่งซื้อผ่านตัวแทนทำงานอย่างไร",
-      guide_p:"ผู้ขายญี่ปุ่นจำนวนมากไม่ส่งสินค้าไปต่างประเทศ บริการตัวแทนจะซื้อสินค้าแทนคุณในญี่ปุ่น รับสินค้าเข้าคลัง แล้วจัดส่งไปยังประเทศของคุณ",
-      s1:"1. ค้นหาและประมูล", s2:"2. สินค้าถึงคลัง", s3:"3. จัดส่งระหว่างประเทศ",
-      guide_link:"ดูคู่มือการซื้อผ่าน Buyee ทีละขั้นตอน →", first_link:"ซื้อของจากญี่ปุ่นครั้งแรก? ดูขั้นตอนการซื้อ →",
-      faq_h:"คำถามที่พบบ่อย",
-      q1:"จะซื้อการ์ด TCG ญี่ปุ่นจากต่างประเทศได้อย่างไร?",
-      a1:"ใช้บริการตัวแทนสั่งซื้ออย่าง Buyee ซึ่งจะประมูลหรือซื้อสินค้าบนแพลตฟอร์มญี่ปุ่นแทนคุณ แล้วจัดส่งไปยังที่อยู่ของคุณ เว็บไซต์นี้ไม่ได้ขายสินค้าเอง",
-      q2:"มีค่าใช้จ่ายอะไรบ้าง?",
-      a2:"โดยทั่วไปได้แก่ ราคาสินค้า ค่าบริการตัวแทน ค่าจัดส่งภายในญี่ปุ่น ค่าจัดส่งระหว่างประเทศ ค่าธรรมเนียมการชำระเงิน และอากรหรือภาษีนำเข้าในประเทศของคุณ ค่าธรรมเนียมอาจเปลี่ยนแปลงได้ โปรดตรวจสอบหน้าค่าธรรมเนียมอย่างเป็นทางการของ Buyee ก่อนประมูล เว็บไซต์นี้ไม่เก็บค่าใช้จ่ายใดๆ จากคุณ",
-      q3:"“ผ่านการประเมิน” หรือ “ยืนยันของแท้” ในรายการสินค้าหมายความว่าอะไร?",
-      a3:"ป้ายกำกับนี้กำหนดโดยผู้ขายในรายการสินค้าของญี่ปุ่น และเป็นการแจ้งด้วยตนเองของผู้ขาย เว็บไซต์นี้ไม่ได้ตรวจสอบหรือรับประกันความเป็นของแท้หรือสภาพของสินค้าใดๆ โปรดดูรูปภาพและรายละเอียดในรายการบน Buyee และตัดสินใจด้วยตนเองก่อนซื้อ",
-      q4:"มีวิธีชำระเงินและจัดส่งแบบใดบ้าง?",
-      a4:"Buyee รองรับบัตรเครดิตหลักและวิธีชำระเงินอื่นๆ และมีบริษัทขนส่งระหว่างประเทศหลายราย ตัวเลือกที่ใช้ได้ขึ้นอยู่กับประเทศของคุณ โปรดตรวจสอบบนเว็บไซต์ของ Buyee",
-      f_about:"เกี่ยวกับเรา", f_privacy:"นโยบายความเป็นส่วนตัว", f_contact:"ติดต่อ", f_cookie:"ตั้งค่าคุกกี้",
-      f_disc:"เว็บไซต์นี้เป็นคู่มือข้อมูลอิสระ เราไม่ได้มีส่วนเกี่ยวข้องหรือได้รับการรับรองจาก Buyee หรือแพลตฟอร์มใดๆ และเราไม่ได้ขาย ตรวจสอบ หรือจัดส่งสินค้า ธุรกรรมทั้งหมดดำเนินการโดยบริการตัวแทนที่คุณเลือก ป้ายกำกับเช่น “ผ่านการประเมิน” หรือ “ยืนยันของแท้” ถูกกำหนดโดยผู้ขายหรือระบบภายนอก เว็บไซต์นี้ไม่รับประกันความเป็นของแท้หรือสภาพสินค้า",
-      about_t:"เกี่ยวกับเรา",
-      about_b:"JapanMania ดำเนินการโดยนักพัฒนาอิสระในญี่ปุ่น เราสรุปข่าวการ์ดสะสมญี่ปุ่นทุกสัปดาห์ และอธิบายวิธีที่นักสะสมต่างประเทศซื้อผ่านบริการตัวแทน",
-      priv_t:"นโยบายความเป็นส่วนตัวและการเปิดเผยแอฟฟิลิเอต",
-      p_info_l:"ข้อมูลที่เราเก็บ:", p_info:"หากคุณติดต่อเรา เราจะได้รับอีเมลและข้อความที่คุณส่งมา และใช้เพื่อตอบกลับเท่านั้น",
-      p_an_l:"การวิเคราะห์:", p_an:"เราใช้ Google Analytics ซึ่งใช้คุกกี้ เพื่อทำความเข้าใจว่าผู้เข้าชมใช้งานเว็บไซต์อย่างไร ข้อมูลเป็นแบบรวม และไม่ได้ใช้ระบุตัวตนของคุณ ผู้เข้าชมจาก EEA สหราชอาณาจักร และสวิตเซอร์แลนด์จะถูกขอความยินยอมก่อน และคุกกี้วิเคราะห์จะถูกตั้งค่าเฉพาะเมื่อคุณยอมรับเท่านั้น คุณสามารถเปลี่ยนตัวเลือกได้ทุกเมื่อผ่าน “ตั้งค่าคุกกี้” ที่ด้านล่างของหน้า",
-      p_aff_l:"ลิงก์แอฟฟิลิเอต:", p_aff:"ลิงก์บางส่วนไปยัง Buyee เป็นลิงก์แอฟฟิลิเอต หากคุณซื้อสินค้าหลังจากคลิก เราอาจได้รับค่าคอมมิชชันโดยคุณไม่ต้องเสียค่าใช้จ่ายเพิ่ม โปรแกรมแอฟฟิลิเอตอาจใช้คุกกี้เพื่อติดตามการแนะนำ",
-      p_3p_l:"เว็บไซต์ภายนอก:", p_3p:"การซื้อเกิดขึ้นบนเว็บไซต์ภายนอกที่มีนโยบายความเป็นส่วนตัวของตนเอง เราไม่รับผิดชอบต่อการดำเนินการของเว็บไซต์เหล่านั้น",
-      p_ct_l:"ติดต่อ:", p_ct:"หากมีคำถามเกี่ยวกับความเป็นส่วนตัว โปรดใช้แบบฟอร์มติดต่อบนเว็บไซต์นี้",
-      contact_t:"ติดต่อเรา", c_email:"อีเมลของคุณ", c_msg:"ข้อความ", c_ph:"พิมพ์ข้อความของคุณ...", c_send:"ส่งข้อความ",
-      cb_text:"เราใช้คุกกี้เพื่อการวิเคราะห์ เพื่อทำความเข้าใจว่าผู้เข้าชมใช้งานเว็บไซต์อย่างไร คุณสามารถยอมรับหรือปฏิเสธได้", cb_accept:"ยอมรับ", cb_reject:"ปฏิเสธ"
-    }
-  };
-
-  /* ===== Language switcher ===== */
-  (function(){
-    var LANGS = ['en','zh-TW','zh-CN','es','fr','de','ko','th'];
-    var EN = {};
-    document.querySelectorAll('[data-i18n]').forEach(function(el){ var k=el.dataset.i18n; if(!(k in EN)) EN[k]=el.innerHTML; });
-    document.querySelectorAll('[data-i18n-ph]').forEach(function(el){ EN[el.dataset.i18nPh]=el.getAttribute('placeholder'); });
-    var md = document.querySelector('meta[name="description"]');
-    EN.title = document.title; if (md) EN.desc = md.content;
-    I18N.en = EN;
-
-    function pick(){
-      try { var p=new URLSearchParams(location.search).get('lang'); if(p && LANGS.indexOf(p)>-1) return p; } catch(e){}
-      try { var s=localStorage.getItem('jm_lang'); if(s && LANGS.indexOf(s)>-1) return s; } catch(e){}
-      var navs = navigator.languages || [navigator.language || 'en'];
-      for (var i=0;i<navs.length;i++){
-        var l=(navs[i]||'').toLowerCase();
-        if (l.indexOf('zh')===0) return /tw|hk|mo|hant/.test(l) ? 'zh-TW' : 'zh-CN';
-        var b=l.split('-')[0];
-        if (LANGS.indexOf(b)>-1) return b;
-      }
-      return 'en';
-    }
-    function apply(lang, save){
-      var d = I18N[lang] || EN;
-      var t = function(k){ return d[k]!=null ? d[k] : EN[k]; };
-      document.querySelectorAll('[data-i18n]').forEach(function(el){ var v=t(el.dataset.i18n); if(v!=null) el.innerHTML=v; });
-      document.querySelectorAll('[data-i18n-ph]').forEach(function(el){ var v=t(el.dataset.i18nPh); if(v!=null) el.setAttribute('placeholder', v); });
-      document.title = t('title');
-      if (md && t('desc')) md.content = t('desc');
-      document.documentElement.lang = lang;
-      var sel = document.getElementById('langSelect'); if (sel) sel.value = lang;
-      if (save) { try { localStorage.setItem('jm_lang', lang); } catch(e){} }
-    }
-    window.changeLanguage = function(lang){
-      apply(lang, true);
-      if (typeof gtag === 'function') gtag('event', 'change_language', { language: lang });
-    };
-    apply(pick(), false);
-  })();
-
-  /* ===== Cookie consent (EU visitors) ===== */
-  (function(){
-    var banner = document.getElementById('cookieBanner');
-    function saved(){ try { return localStorage.getItem('jm_consent'); } catch(e){ return null; } }
-    function isEuropeTZ(){
-      try {
-        var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-        return tz.indexOf('Europe/')===0 || /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
-      } catch(e){ return false; }
-    }
-    function setConsent(v){
-      gtag('consent', 'update', { analytics_storage: v });
-      try { localStorage.setItem('jm_consent', v); } catch(e){}
-      banner.hidden = true;
-    }
-    if (!saved() && isEuropeTZ()) banner.hidden = false;
-    document.getElementById('cbAccept').addEventListener('click', function(){ setConsent('granted'); });
-    document.getElementById('cbReject').addEventListener('click', function(){ setConsent('denied'); });
-    document.getElementById('cookieSettings').addEventListener('click', function(e){ e.preventDefault(); banner.hidden = false; });
-  })();
-  </script>
+  <script src="/site.js"></script>
   <!-- Affiliates.One site verification (Ad Link is set to Disabled in the dashboard, 2026-12-07) -->
   <script>var ConverlyCustomData = {channelId: null};</script>
   <script async defer src="https://cdn.adotone.com/production/adlinks/2b9323d7a1a3064396c3d33ef6a0802b5c5d6f86c1e346f2c501f71f52a46179.js"></script>
