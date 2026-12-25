@@ -78,6 +78,11 @@ def page_head(title, desc, canonical, extra_head="", active="weekly"):
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(desc)}">
   <link rel="canonical" href="{canonical}">
+  <meta property="og:image" content="https://japanmania.store/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="JapanMania: Japan TCG News and Buying Guide">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:type" content="article">
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(desc)}">
