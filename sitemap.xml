@@ -25,6 +25,18 @@
     <loc>https://japanmania.store/one-piece</loc>
   </url>
   <url>
+    <loc>https://japanmania.store/picks/dragonball</loc>
+  </url>
+  <url>
+    <loc>https://japanmania.store/picks/onepiece</loc>
+  </url>
+  <url>
+    <loc>https://japanmania.store/picks/pokemon</loc>
+  </url>
+  <url>
+    <loc>https://japanmania.store/picks/yugioh</loc>
+  </url>
+  <url>
     <loc>https://japanmania.store/pokemon</loc>
   </url>
   <url>
@@ -35,7 +47,11 @@
   </url>
   <url>
     <loc>https://japanmania.store/weekly/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-03</lastmod>
+  </url>
+  <url>
+    <loc>https://japanmania.store/weekly/2027-01-03-tcg</loc>
+    <lastmod>2027-01-03</lastmod>
   </url>
   <url>
     <loc>https://japanmania.store/weekly/2026-12-27-tcg</loc>
@@ -68,17 +84,5 @@
   <url>
     <loc>https://japanmania.store/weekly/2026-11-08-tcg</loc>
     <lastmod>2026-11-08</lastmod>
-  </url>
-  <url>
-    <loc>https://japanmania.store/picks/dragonball</loc>
-  </url>
-  <url>
-    <loc>https://japanmania.store/picks/onepiece</loc>
-  </url>
-  <url>
-    <loc>https://japanmania.store/picks/pokemon</loc>
-  </url>
-  <url>
-    <loc>https://japanmania.store/picks/yugioh</loc>
   </url>
 </urlset>
